@@ -1,0 +1,2 @@
+# Fontes de módulos ficam byte a byte: o content_hash assinado cobre os bytes exatos
+submissions/** -text
